@@ -6,5 +6,12 @@
   "token_hmac_secret_key": "my_secret",
   "api_key": "my_api_key",
   "allowed_origins": [],
-  "allow_subscribe_for_client": true
+  "allow_anonymous_connect_without_token": true,
+  "namespaces": [
+    {
+      "name": "chat",
+      "allow_user_limited_channels": true,
+      "allow_subscribe_for_anonymous": false
+    }
+  ]
 }
